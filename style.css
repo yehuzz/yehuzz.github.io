@@ -57,3 +57,31 @@ dt{font:500 .8rem var(--m);color:var(--mute);text-transform:uppercase;letter-spa
 dd{margin:0;overflow-wrap:anywhere}
 footer{padding:1.5rem 0 2.5rem;color:var(--mute);font:400 .78rem var(--m)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ---- v2: off-white, raised headers, loading buttons, stretch ---- */
+html{overflow-x:hidden;overscroll-behavior-y:none}
+body{background:#EDE9E2}
+body::before{background:radial-gradient(40% 35% at 15% 20%,#E4DDF0 0,transparent 70%),radial-gradient(35% 40% at 85% 15%,#EDE8F3 0,transparent 70%),radial-gradient(45% 40% at 70% 85%,#E2DAEE 0,transparent 70%),radial-gradient(40% 40% at 10% 90%,#EFEBE4 0,transparent 70%),#EDE9E2}
+.glass{background:rgba(246,243,237,.62)}
+.chips li{background:#E9E3F3}
+header.top{background:transparent;backdrop-filter:none;border:0;padding:.7rem 0 0}
+header.top .w{padding:.55rem 1rem}
+.raised,header.top .w,.page-head,.hero{background:rgba(247,244,238,.6);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.55);border-radius:20px;
+box-shadow:9px 9px 22px rgba(86,70,110,.16),-9px -9px 22px rgba(255,255,255,.75)}
+.page-head{padding:2rem 1.75rem;margin-top:1.5rem}
+.page-head+.grid,.page-head+.th,.page-head+.cols{padding-top:1.75rem}
+.hero{margin-top:1.5rem;padding:2.75rem 1.75rem;text-align:center}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);letter-spacing:-.03em}
+.hero .about{margin:0 auto}.hero .cta{justify-content:center}
+.kpis{margin-top:1.75rem}
+.btn,nav a{position:relative;overflow:hidden;isolation:isolate;box-shadow:0 4px 12px rgba(109,40,217,.25);transition:color .3s}
+.btn::before,nav a::before{content:"";position:absolute;inset:0;z-index:-1;width:0;background:#3B1480;transition:width .9s linear}
+.btn:hover::before,nav a:hover::before,.btn:focus-visible::before,nav a:focus-visible::before{width:100%}
+.btn:hover,nav a:hover{background:var(--pur);border-color:var(--pur);color:#fff}
+.btn.alt:hover{background:#fff;color:var(--pur)}
+nav a[aria-current]{background:#F7F4EE;color:var(--pur)}
+nav a[aria-current]::before{background:#E3D9F7}
+nav a[aria-current]:hover{color:var(--pur)}
+hr.line{border:0;border-top:1px solid rgba(109,40,217,.28);max-width:62rem;margin:1rem auto 0;width:calc(100% - 2.5rem)}
+#page{transform-origin:50% 100%;will-change:transform}
+@media (prefers-reduced-motion:reduce){.btn::before,nav a::before{transition:none}}
