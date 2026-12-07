@@ -85,3 +85,18 @@ nav a[aria-current]:hover{color:var(--pur)}
 hr.line{border:0;border-top:1px solid rgba(109,40,217,.28);max-width:62rem;margin:1rem auto 0;width:calc(100% - 2.5rem)}
 #page{transform-origin:50% 100%;will-change:transform}
 @media (prefers-reduced-motion:reduce){.btn::before,nav a::before{transition:none}}
+
+/* ---- v3: plain headings, compact contact, gallery ---- */
+.page-head,.hero{background:none;backdrop-filter:none;border:0;box-shadow:none;border-radius:0}
+.page-head{padding:2.5rem 0 .5rem;margin-top:1rem}
+.hero{padding:3rem 0 1.5rem;margin-top:1rem}
+.page-head+.grid,.page-head+.th,.page-head+.cols,.page-head+.gal{padding-top:1.5rem}
+.contact-s{padding:1.5rem 0 1rem}
+.contact-s h2{font-size:1.15rem;margin-bottom:.4rem}
+.contact-s .lead{font-size:.88rem;line-height:1.5;margin:0}
+.contact-s dl{font-size:.88rem;line-height:1.5;gap:.3rem 1.2rem;margin-top:.8rem}
+.contact-s dt{font-size:.7rem}
+.gal{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,26rem),1fr));padding-bottom:3rem}
+.shot{margin:0;padding:.8rem}
+.shot img{display:block;width:100%;height:auto;background:#fff;border-radius:8px}
+.shot figcaption{padding:.7rem .2rem .1rem;font-size:.92rem}
