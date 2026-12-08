@@ -100,3 +100,8 @@ hr.line{border:0;border-top:1px solid rgba(109,40,217,.28);max-width:62rem;margi
 .shot{margin:0;padding:.8rem}
 .shot img{display:block;width:100%;height:auto;background:#fff;border-radius:8px}
 .shot figcaption{padding:.7rem .2rem .1rem;font-size:.92rem}
+.shot img.zoom{cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:99;background:rgba(20,15,35,.92);overflow:auto;padding:3.5rem .75rem 1rem;-webkit-overflow-scrolling:touch}
+#lb[hidden]{display:none}
+#lb img{display:block;width:max(100%,1100px);height:auto;background:#fff;border-radius:6px}
+#lb button{position:fixed;top:.8rem;right:.8rem;z-index:100;font:500 .85rem var(--d);background:var(--pur);color:#fff;border:2px solid #fff;border-radius:999px;padding:.4rem 1rem;cursor:pointer}
